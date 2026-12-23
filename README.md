@@ -1,4 +1,1 @@
-# nobita
-Problem:Lonliness
-Solution:AI friend
-Features:keep talking
+“GIAN IS THE BEST”
